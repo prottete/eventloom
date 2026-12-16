@@ -1,0 +1,8 @@
+{"id":"a1","at":"2026-01-01T09:00:00Z","account":"lab-blue","outcome":"denied"}
+{"id":"b1","at":"2026-01-01T09:02:00Z","account":"lab-green","outcome":"denied"}
+{"id":"a3","at":"2026-01-01T09:04:00Z","account":"lab-blue","outcome":"denied"}
+{"id":"a2","at":"2026-01-01T10:01:00+01:00","account":"lab-blue","outcome":"denied"}
+{"id":"a2","at":"2026-01-01T10:01:00+01:00","account":"lab-blue","outcome":"denied"}
+{"id":"b2","at":"2026-01-01T09:03:00Z","account":"lab-green","outcome":"denied"}
+{"id":"a4","at":"2026-01-01T09:05:00Z","account":"lab-blue","outcome":"accepted"}
+{"id":"b3","at":"2026-01-01T09:07:00Z","account":"lab-green","outcome":"denied"}
